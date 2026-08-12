@@ -61,6 +61,3 @@ int main(){
 
     return 0;
 }
-[24bcs061@mepcolinux ex3]$^C
-[24bcs061@mepcolinux ex3]$
-
