@@ -1,4 +1,3 @@
-[24bcs061@mepcolinux ex3]$cat parentchild.c
 #include <stdio.h>
 #include <stdlib.h>
 #include <sys/types.h>
